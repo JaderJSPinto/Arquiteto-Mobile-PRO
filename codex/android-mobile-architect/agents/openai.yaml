@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android Mobile Architect"
+  short_description: "Architecture and UI guardrails for Android apps"
+  default_prompt: "Use $android-mobile-architect to design or implement a Kotlin Jetpack Compose Android app with strong architecture, UI, security, and performance standards."
